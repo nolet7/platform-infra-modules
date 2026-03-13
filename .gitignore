@@ -1,0 +1,12 @@
+# Ignore Terraform local files and editor temp files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+plan.json
+.terraform.lock.hcl
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/

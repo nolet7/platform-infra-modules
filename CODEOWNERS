@@ -1,0 +1,6 @@
+# Defines default code owners for Terraform module changes.
+
+* @nolet7
+/modules/aws/ @nolet7
+/modules/azure/ @nolet7
+/docs/ @nolet7
